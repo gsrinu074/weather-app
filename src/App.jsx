@@ -1,11 +1,13 @@
-import './App.css'
+import "./App.css";
+import { HomePage } from "./HomePage.jsx";
+import { Routes, Route } from "react-router";
 
 function App() {
   return (
-    <section id="center">
-      <h1>Weather App</h1>
-    </section>
-  )
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+    </Routes>
+  );
 }
 
-export default App
+export default App;
